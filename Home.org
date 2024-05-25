@@ -1,0 +1,6 @@
+Welcome to the dotfiles wiki!
+
+* Installation
+#+begin_src bash
+nix-shell - p git --command "git clone https://github.com/jhilker98/dotfiles.git; cd dotfiles; git switch snowflake"
+#+end_src
